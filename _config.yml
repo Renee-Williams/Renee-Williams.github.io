@@ -22,8 +22,8 @@ avatar_image: /img/profile_picture.jpg
 
 #-------------------------------
 # Contact links
-linkedln: "https://linkedln.com/#" # Add your linkedln handle
-github: "https://github.com/#"  # Add your github handle
+linkedln: "https://www.linkedin.com/in/renee-williams-65a7b6441/" # Add your linkedln handle
+github: "https://github.com/Renee-Williams/Renee-Williams.github.io/#"  # Add your github handle
 
 paginate: 6
 paginate_path: "/page/:num"
